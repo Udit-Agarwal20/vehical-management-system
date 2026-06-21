@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Vehicle</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="form-container">
+        <div class="header-bar">
+            <h1>Add New Vehicle</h1>
+        </div>
+
+        <form action="/add" method="POST">
+            <div class="form-group">
+                <input type="text" name="vehicleName" placeholder="Vehicle Name" required />
+            </div>
+
+            <div class="form-group">
+                <input type="text" name="company" placeholder="Company" required />
+            </div>
+
+            <div class="form-group">
+                <input type="text" name="model" placeholder="Model" required />
+            </div>
+
+            <div class="form-group">
+                <input type="number" name="price" placeholder="Price" required />
+            </div>
+
+            <div class="form-group">
+                <input type="text" name="color" placeholder="Color" required />
+            </div>
+
+            <div class="form-group">
+                <input type="text" name="features" placeholder="Features (e.g., Sunroof, GPS)" />
+            </div>
+
+            <button type="submit" class="btn btn-primary">Save Vehicle</button>
+            <br><br>
+            <a href="/" class="btn btn-outline">Cancel</a>
+        </form>
+    </div>
+</body>
+</html>

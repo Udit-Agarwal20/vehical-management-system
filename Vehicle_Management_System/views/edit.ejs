@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Vehicle</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="form-container">
+        <div class="header-bar">
+            <h1>Edit Vehicle</h1>
+        </div>
+
+        <form action="/edit/<%= vehicle._id %>" method="POST">
+            <div class="form-group">
+                <input type="text" name="vehicleName" value="<%= vehicle.vehicleName %>" placeholder="Vehicle Name" required />
+            </div>
+
+            <div class="form-group">
+                <input type="text" name="company" value="<%= vehicle.company %>" placeholder="Company" required />
+            </div>
+
+            <div class="form-group">
+                <input type="text" name="model" value="<%= vehicle.model %>" placeholder="Model" required />
+            </div>
+
+            <div class="form-group">
+                <input type="number" name="price" value="<%= vehicle.price %>" placeholder="Price" required />
+            </div>
+
+            <div class="form-group">
+                <input type="text" name="color" value="<%= vehicle.color %>" placeholder="Color" required />
+            </div>
+
+            <div class="form-group">
+                <input type="text" name="features" value="<%= vehicle.features %>" placeholder="Features" />
+            </div>
+
+            <button type="submit" class="btn btn-primary">Update Vehicle</button>
+            <br><br>
+            <a href="/" class="btn btn-outline">Cancel</a>
+        </form>
+    </div>
+</body>
+</html>

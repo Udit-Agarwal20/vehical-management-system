@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Management System</title>
+    <link rel="stylesheet" href="/style.css"> 
+</head>
+<body>
+    <div class="container">
+        
+        <div class="header-bar">
+            <h1>Vehicle Management</h1>
+            <a href="/add" class="btn btn-primary" style="width: auto;">+ Add Vehicle</a>
+        </div>
+
+        <form class="action-bar">
+            <input type="text" name="search" placeholder="Search Vehicle...">
+            <select name="sort">
+                <option value="">Sort by Price</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+            <button class="btn btn-primary">Apply</button>
+        </form>
+
+        <div class="vehicle-grid">
+            <% vehicles.forEach(vehicle => { %>
+                <div class="vehicle-card">
+                    <h3><%= vehicle.vehicleName %></h3>
+                    <p><strong>Company:</strong> <%= vehicle.company %></p>
+                    <p><strong>Model:</strong> <%= vehicle.model %></p>
+                    <p><strong>Price:</strong> $<%= vehicle.price %></p>
+                    <p><strong>Color:</strong> <%= vehicle.color %></p>
+                    <p><strong>Features:</strong> <%= vehicle.features %></p>
+
+                    <div class="card-actions">
+                        <a href="/edit/<%= vehicle._id %>" class="btn btn-outline">Edit</a>
+                        <a href="/delete/<%= vehicle._id %>" class="btn btn-danger">Delete</a>
+                    </div>
+                </div>
+            <% }) %>
+        </div>
+
+    </div>
+</body>
+</html>
